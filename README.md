@@ -54,7 +54,7 @@ flowchart LR
 * **Name:** `nautilus-launch-template`
 * AMI: Amazon Linux 2
 * Instance Type: t2.micro
-* Security Group: يسمح HTTP (Port 80)
+* Security Group: HTTP (Port 80)
 
 #### 📜 User Data Script
 
